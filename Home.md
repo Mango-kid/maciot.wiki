@@ -1,1 +1,14 @@
-Welcome to the maciot wiki!
+### MacIoT Board: An Educational Development Board
+
+The MacIoT board allows students to explore and experiment with IoT technology on the go. The board is designed around the ESP32 Chip from Espressif. This allows the board to have Wifi (802.11b/n/g), BLE, and Bluetooth 4.2. Along with these IoT communication protocols the board also has a series of sensors and peripherals for interfacing with the real world.
+
+The MacIoT board is open source hardware licensed under the GNU GPLv3 license. This allows students and educators to explore the design and re-implement it in there own applications while continuing to share there explorations with others.  
+
+## Resources
+***
+* About the Board
+* Board Hardware Overview
+* Installing the Software
+* Blinky Program
+* WiFi, MQTT and a sensor
+* Manufacturing the Board
