@@ -4,7 +4,7 @@ The MacIoT board allows students to explore and experiment with IoT technology o
 
 The MacIoT board is open source hardware licensed under the GNU GPLv3 license. This allows students and educators to explore the design and re-implement it in there own applications while continuing to share there explorations with others.  
 
-## Resources
+### Resources
 ***
 * About the Board
 * Board Hardware Overview
