@@ -7,7 +7,8 @@ The MacIoT board is open source hardware licensed under the GNU GPLv3 license. T
 ### Resources
 ***
 * [About the Board](https://github.com/Mango-kid/maciot/wiki/About-the-Board)
-* Board Hardware Overview
+* [Board Hardware Overview](https://github.com/Mango-kid/maciot/wiki/Board-Hardware-Overview)
+* Pin Definitions
 * Installing the Software
 * Blinky Program
 * WiFi, MQTT and a sensor
