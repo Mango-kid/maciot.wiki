@@ -1,6 +1,6 @@
 The below table defines all of the pins on the board and how they will be used in software. The column Arduino Pin refers to the physical label on the MacIoT Board.
  
-[An Image of the pin labels](https://github.com/Mango-kid/maciot/raw/master/images/pins.JPG)
+[An Image of some of the pin labels](https://github.com/Mango-kid/maciot/raw/master/images/pins.JPG)
 
 For an example lets say you wanted to setup the LED number 0 as an output so that we can later blink it. We would refer to the LED in software as below.
 
