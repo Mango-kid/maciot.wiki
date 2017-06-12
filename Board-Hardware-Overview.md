@@ -1,3 +1,5 @@
+![](https://github.com/Mango-kid/maciot/raw/master/images/layout.png)
+
 ## Hardware Features
 * ESP32 MicroController (80Mhz, 4Mb Flash)
 * USB Programmable (CP2101)
