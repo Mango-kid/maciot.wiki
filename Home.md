@@ -15,3 +15,8 @@ The MacIoT board is open source hardware licensed under the GNU GPLv3 license. T
 
 ### Manufacturing
 ***
+* Manufacturing Workflow
+* Application of Solder Paste
+* Pick and Place assembly
+* Through Hole Assembly
+* Testing and Programming
