@@ -4,7 +4,7 @@ You may have a different port label than _ttyACM0_ you may have something that l
 ![](https://github.com/Mango-kid/maciot/raw/master/images/board_setup.png)
 
 ***
-Now in the programming field we need the following code. Take a look at the comments in the code to gain a better understanding of how the program is operating. 
+Now in the programming field we need the following code. Take a look at the comments in the code to gain a better understanding of how the program is operating. Dont just upload the code right away you wont learn anything. Instead take a look at the code and see if you can tell what it is doing.  
 ```c
 /* the setup function is called once on startup */
 void setup() {
@@ -26,3 +26,13 @@ void loop() {
 }
 
 ``` 
+Click the check-mark in Arduino to see if your program compiles. If it doesn't take a look at the errors in the red section at the bottom. If you don't understand the error maybe Google it. 
+***
+
+## Programming the Board
+Once we have type verified that the code will compile we need to load it on the board. To do this we have to make sure the board is connected and that our Arduino is configured as described above.
+
+### Putting the Board in Program Mode
+To put the board in program mode we must push both the enable and flash buttons at the same time and hold them down. Now release the enable button and then release the flash button. The controller it now in program mode
+
+Now click the upload button in Arduino and the code will be loaded on to the MacIoT Board. Once the uploading has finished (usually takes about 5 - 10 seconds) press the Enable button to reset the board and the program will start running.  
