@@ -9,3 +9,6 @@ Instead of trying to squeeze IoT development into one course this board is given
 
 ### Open Source Initiative
 The MacIoT board is open source hardware. This means that all of the designs are publicly available for people to explore and modify as they wish. Besides making contributions to the OSH community we also hope that hope that other schools will take this board and modify it for there own purposes for the sake of education and research.  
+
+### Manufacturability
+To help expand students knowledge of IoT design beyond just putting wires and code together the MacIoT Board is also design to be manufactured on campus where students can be a part of the fabrication process. This gives them direct exposure to many different aspects of product life-cycle. 
